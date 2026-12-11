@@ -63,16 +63,6 @@
 
 ---
 
-## 📊 3D Contribution Graph
-
-<div align="center">
-
-  <img src="https://github.com/Naman7564/Naman7564/blob/output/profile-green-animate.svg?raw=true" alt="3D Contribution Graph" />
-
-</div>
-
----
-
 ## 🐍 GitHub Contribution Snake
 
 <div align="center">
