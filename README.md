@@ -63,21 +63,11 @@
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 3D Contribution Graph
 
 <div align="center">
 
-  <img src="https://streak-stats.demolab.com?user=Naman7564&theme=github-dark&hide_border=true" alt="GitHub Streak" />
-
-</div>
-
----
-
-## 📈 Activity Graph
-
-<div align="center">
-  
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Naman7564&theme=github-compact&hide_border=true" alt="GitHub Activity Graph" />
+  <img src="https://raw.githubusercontent.com/Naman7564/Naman7564/output/profile-green-animate.svg" alt="3D Contribution Graph" />
 
 </div>
 
