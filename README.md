@@ -77,7 +77,7 @@
 
 <div align="center">
   
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Naman7564&theme=github-compact&hide_border=true" alt="GitHub Activity Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Naman7564&theme=github-compact&hide_border=true" alt="GitHub Activity Graph" />
 
 </div>
 
