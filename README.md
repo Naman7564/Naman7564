@@ -67,7 +67,7 @@
 
 <div align="center">
 
-  <img src="https://raw.githubusercontent.com/Naman7564/Naman7564/output/profile-green-animate.svg" alt="3D Contribution Graph" />
+  <img src="https://github.com/Naman7564/Naman7564/blob/output/profile-green-animate.svg?raw=true" alt="3D Contribution Graph" />
 
 </div>
 
