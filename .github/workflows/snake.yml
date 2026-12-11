@@ -86,7 +86,7 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
 
       - name: Copy 3D Contributions to dist
-        run: cp profile-3d-contrib/profile-green-animate.svg dist/
+        run: sudo cp profile-3d-contrib/profile-green-animate.svg dist/
 
       # Step 3: Deploy the generated files to the 'output' branch
 
