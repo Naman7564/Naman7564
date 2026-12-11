@@ -54,15 +54,6 @@
 
 ---
 
-## 📚 Currently Learning / Exploring
-
-- ✅ Building **CI/CD pipelines** with **GitHub Actions**  
-- ✅ Deploying simple apps on **Linux servers**  
-- ✅ Basics of **Docker** & containerization  
-- ✅ Improving **Python scripting** for automation  
-
----
-
 ## 🐍 GitHub Contribution Snake
 
 <div align="center">
