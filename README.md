@@ -12,26 +12,21 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Pursuing **BCA (Bachelor of Computer Applications)** – **4th Semester**  
-  at **Manipal University Jaipur**  
-- 🛠️ Working as a **DevOps Engineer Intern**, exploring how to ship software  
-  **faster, safer, and more reliably**  
-- 💻 I love **Linux, automation, CI/CD, containers, and monitoring**  
-- 🌱 Currently learning & practicing:  
-  `Git & GitHub` · `GitHub Actions` · `Linux` · `Docker` · `Basic Cloud Concepts`  
-- 🎯 Goal: Become a strong **DevOps + Cloud Engineer** who can manage complete  
-  pipelines from **code → deploy → monitor**
+- 🎓 **BCA (4th Sem)** at **Manipal University Jaipur**
+- 🛠️ **Six-month DevOps Intern** focused on reliable, automated delivery
+- 💻 Into **Linux, CI/CD, Docker, and monitoring**
+- 🌱 Learning: `Git` · `GitHub Actions` · `Linux` · `Docker` · `Cloud Basics`
+- 🎯 Goal: **DevOps + Cloud Engineer** (`code → deploy → monitor`)
 
 ---
 
-## 🚀 What I Do in DevOps (Intern Journey)
+## 🚀 What I Do in DevOps
 
-- 🔁 **CI/CD Pipelines** – understanding how code moves from commit to deployment  
-- 🧪 **Testing & Automation** – learning to automate build/test workflows  
-- 🐧 **Linux & Servers** – configuring environments and troubleshooting issues  
-- 📦 **Containers (Docker – learning)** – packaging apps for consistent deploys  
-- 📊 **Monitoring & Observability** – exploring **Dynatrace** to track app health  
-- 📂 **Version Control** – daily work with **Git & GitHub**
+- 🔁 **CI/CD & Automation** – build, test, and deployment workflows
+- 🐧 **Linux & Servers** – environment setup and troubleshooting
+- 📦 **Docker (learning)** – containerizing apps for consistent deploys
+- 📊 **Monitoring** – exploring **Dynatrace** and app health tracking
+- 📂 **Version Control** – daily **Git & GitHub** workflows
 
 ---
 
